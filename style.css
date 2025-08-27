@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body {
+    background: #ebebeb;
+    color: black;
+    padding-top: 70px;
+}
+#header {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    background-image: url("images/acc.png");
+}
+img {
+    max-width: 100%;
+    height: auto;
+    padding-right: 10px;
+}
+.container {
+    padding-bottom: 5px;
+    margin: auto;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    height: 70px;
+    width: 100%;
+    padding-right: 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #d4d4d4;
+    border-bottom: #323232 0.5px solid;
+}
+.logo {
+    width: 230px;
+    padding-left: 80px;
+}
+.nav p {
+    font-size: 25px;
+    color: #ff429d;
+    font-weight: 600;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+    font-weight: 500; 
+}
+nav ul li a {
+    color: #323232;
+    text-decoration: none;
+    font-size: 17px;
+}
+nav ul li a:hover {
+    color: #ff429d;
+}
+.header-text {
+    margin-top: 90px;
+    margin-left: 45px;
+    text-align: left;
+    
+}
+.header-text h1 {
+    font-size: 80px;
+    color: #323232;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-left: 50px;
+}
+.header-text h1 span {
+    color: #ff429d;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.header-text p {
+    font-size: 25px;
+    color: #323232;
+    padding-top: 30px;
+    padding-left: 50px;
+    line-height: 1.6;
+}
+.header-img {
+    margin-top: -500px;
+    margin-right: -8px;
+}
+.cta-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    margin-top: 40px;
+    margin-left: 90px;
+    font-size: 20px;
+    color: whitesmoke;
+    background-color: #ff429d;
+    border: none;
+    border-radius: 30px;
+    border: #323232 2px solid;
+    text-decoration: none;
+    transition: 0.3s;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.cta-btn a:hover {
+    background-color: #b2b2b2;
+    color: #323232;
+}
+.cta-btn a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+.about-container {
+    margin: auto;
+}
+.about-container .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap; /* biar responsive */
+    background: #d4d4d4;
+    border-radius: 30px;
+    padding: 50px 0px 0px 0px;
+    margin: 50px 50px 50px 50px;
+    
+}
+.about-container .column1 img {
+    width: 400px;
+    border-radius: 20px;
+    margin-top: -30px;
+    padding-left: 40px ;
+}
+.about-container .column2 {
+    flex: 1;
+    margin-top: -30px;
+    padding-right: 90px;
+    gap: 30px;
+}
+.about-container .column2 h1 {
+    font-size: 60px;
+    color: #323232;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: -260px;
+}
+.about-container .column2 p {
+    font-size: 20px;
+    color: #323232;
+    line-height: 1.8;
+    margin-top: 20px;
+    text-align: justify;
+}
+.projects-container {
+    padding: 70px 80px 100px;
+    text-align: center;
+}
+.projects-container .row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+    margin-top: 40px;
+}
+.projects-container .columnA img {
+    width: 400px;
+    border-radius: 25px;
+    margin-top: 30px;
+    padding-left: -50px ;
+}
+.projects-container .columnB {
+    flex: 1;
+    margin-top: 5px;
+    gap: 10px;
+    text-align:justify;
+}
+.projects-container h1 {
+    font-size: 60px;
+    color: #323232;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: -75px;
+    
+    text-align: center;
+}
+.projects-container .columnB h2 {
+    font-size: 30px;
+    color: #323232;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 20px;
+}
+.projects-container .columnB p {
+    font-size: 20px;
+    color: #323232;
+    line-height: 1.8;
+    margin-top: 20px;
+    text-align: justify;
+}
+.footer-container {
+    padding: 30px 50px;
+    text-align: center;
+    background: #d4d4d4;
+}
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    padding-bottom: 20px;
+}
+.footer-contact h2 {
+    font-size: 30px;
+    color: #323232;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 20px;
+}
+.footer-contact p {
+    font-size: 15px;
+    color: #323232;
+    list-style: none;
+    font-family: 'poppins', sans-serif;
+    margin-bottom: 10px;
+}
+footer p {
+    font-size: 15px;
+    color: #323232;
+    margin-top: 30px;
+}
